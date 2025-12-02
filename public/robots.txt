@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://topclean-gartenbau.de/sitemap.xml
